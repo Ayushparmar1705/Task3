@@ -1,0 +1,54 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clip0_2571_1631">
+      <rect width="64" height="64" fill="white" />
+    </clipPath>
+    <clipPath id="bgblur_1_2571_1631_clip_box">
+      <rect x="10.22" y="31.98" width="53.78" height="32.02" />
+    </clipPath>
+    <filter id="footer_backdrop_blur_2571_1631" x="-16" y="8" width="96" height="80" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6.67" />
+    </filter>
+    <filter id="filter1_f_2571_1631" x="-23.869" y="-18.7639" width="66.3269" height="68.2183" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+      <feGaussianBlur stdDeviation="9.77778" result="effect1_foregroundBlur_2571_1631" />
+    </filter>
+    <linearGradient id="paint0_linear_2571_1631" x1="42.0648" y1="37.0512" x2="142.381" y2="10.0344" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#41ADEC" />
+      <stop offset="1" stop-color="#E14DFF" />
+    </linearGradient>
+    <linearGradient id="paint1_linear_2571_1631" x1="83.8951" y1="36.9257" x2="20.935" y2="96.0569" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF765A" />
+      <stop offset="1" stop-color="#FF00FB" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip0_2571_1631)">
+    <rect width="64" height="64" fill="#D7D7D7" />
+    <path d="M34.2922 24.4032C48.3374 18.4896 86.0934 17.08 101.334 29.4363V86.5947L49.6634 110.667L31.5849 30.5051C31.0234 28.0155 31.94 25.3936 34.2922 24.4032Z" fill="url(#paint0_linear_2571_1631)" fill-opacity="0.8" />
+    <path d="M34.4219 24.7109C41.3818 21.7805 54.2775 19.9492 67.3535 20.4014C80.3676 20.8514 93.4492 23.5603 101 29.5967V86.3828L49.8965 110.189L31.9102 30.4316C31.3734 28.0513 32.2599 25.6212 34.4219 24.7109Z" stroke="white" stroke-opacity="0.46" stroke-width="0.666667" />
+
+    <!-- Pure-SVG equivalent of Chromium's foreignObject backdrop-filter blur(6.67px) for img tags -->
+    <g clip-path="url(#bgblur_1_2571_1631_clip_box)">
+      <g filter="url(#footer_backdrop_blur_2571_1631)">
+        <rect width="64" height="64" fill="#D7D7D7" />
+        <path d="M34.2922 24.4032C48.3374 18.4896 86.0934 17.08 101.334 29.4363V86.5947L49.6634 110.667L31.5849 30.5051C31.0234 28.0155 31.94 25.3936 34.2922 24.4032Z" fill="url(#paint0_linear_2571_1631)" fill-opacity="0.8" />
+      </g>
+    </g>
+
+    <g data-figma-bg-blur-radius="13.3333">
+      <path d="M13.1386 54.8428C27.1086 46.3057 62.2076 31.4273 91.9997 32.017L90.3788 98.2839L26.3526 114.667L10.6426 61.8054C9.85416 59.1526 10.7771 56.2859 13.1386 54.8428Z" fill="url(#paint1_linear_2571_1631)" fill-opacity="0.7" />
+      <path d="M91.6572 32.3457L90.0518 98.0225L26.5801 114.264L10.9619 61.7109C10.2113 59.1854 11.0949 56.4821 13.3125 55.127C20.2722 50.8739 32.5155 45.0306 46.7402 40.3242C60.859 35.653 76.9054 32.1116 91.6572 32.3457Z" stroke="white" stroke-opacity="0.4" stroke-width="0.666667" />
+    </g>
+
+    <rect opacity="0.6" x="17" y="14.2223" width="3.92377" height="3.92377" transform="rotate(45 17 14.2223)" fill="white" />
+    <rect x="17.2812" y="28.4443" width="1.80951" height="1.80951" transform="rotate(45 17.2812 28.4443)" fill="white" />
+    <rect x="20.6875" y="34.2223" width="1.39051" height="1.39051" transform="rotate(45 20.6875 34.2223)" fill="white" />
+    <rect opacity="0.7" x="7" y="23.1111" width="2.35733" height="2.35733" transform="rotate(45 7 23.1111)" fill="white" />
+
+    <g filter="url(#filter1_f_2571_1631)">
+      <ellipse cx="9.29427" cy="15.3453" rx="8.0224" ry="18.2327" transform="rotate(42.1529 9.29427 15.3453)" fill="white" />
+    </g>
+  </g>
+</svg>

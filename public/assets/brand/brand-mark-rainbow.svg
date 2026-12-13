@@ -1,0 +1,61 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="rainbow_squircle_clip">
+      <path d="M0 12.8C0 8.31958 0 6.07937 0.871948 4.36808C1.63893 2.86278 2.86278 1.63893 4.36808 0.871948C6.07937 0 8.31958 0 12.8 0H19.2C23.6804 0 25.9206 0 27.6319 0.871948C29.1372 1.63893 30.3611 2.86278 31.1281 4.36808C32 6.07937 32 8.31958 32 12.8V19.2C32 23.6804 32 25.9206 31.1281 27.6319C30.3611 29.1372 29.1372 30.3611 27.6319 31.1281C25.9206 32 23.6804 32 19.2 32H12.8C8.31958 32 6.07937 32 4.36808 31.1281C2.86278 30.3611 1.63893 29.1372 0.871948 27.6319C0 25.9206 0 23.6804 0 19.2V12.8Z" />
+    </clipPath>
+    <clipPath id="rainbow_front_card_clip">
+      <path d="M4.92711 20.566C10.1659 17.3646 23.328 11.7853 34.5 12.0064L33.8922 36.8565L9.88235 43L3.99109 23.177C3.69543 22.1822 4.04155 21.1072 4.92711 20.566Z" />
+    </clipPath>
+    <filter id="rainbow_frosted_blur" x="-6" y="6" width="46" height="44" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+    <filter id="rainbow_top_glow" x="-8.95052" y="-7.03646" width="24.8727" height="25.5819" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+      <feGaussianBlur stdDeviation="3.66667" result="effect1_foregroundBlur" />
+    </filter>
+    <linearGradient id="rainbow_base_grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#97D4FF" />
+      <stop offset="0.5" stop-color="#FFBC92" />
+      <stop offset="1" stop-color="#F47FFF" />
+    </linearGradient>
+    <linearGradient id="rainbow_blue_card_grad" x1="15.7742" y1="13.8942" x2="53.3927" y2="3.76291" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#41ADEC" />
+      <stop offset="1" stop-color="#E14DFF" />
+    </linearGradient>
+    <linearGradient id="rainbow_pink_card_grad" x1="31.4608" y1="13.8471" x2="7.85073" y2="36.0213" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF765A" />
+      <stop offset="1" stop-color="#FF00FB" />
+    </linearGradient>
+  </defs>
+
+  <g transform="scale(1.75)">
+    <g clip-path="url(#rainbow_squircle_clip)">
+      <path d="M0 12.8C0 8.31958 0 6.07937 0.871948 4.36808C1.63893 2.86278 2.86278 1.63893 4.36808 0.871948C6.07937 0 8.31958 0 12.8 0H19.2C23.6804 0 25.9206 0 27.6319 0.871948C29.1372 1.63893 30.3611 2.86278 31.1281 4.36808C32 6.07937 32 8.31958 32 12.8V19.2C32 23.6804 32 25.9206 31.1281 27.6319C30.3611 29.1372 29.1372 30.3611 27.6319 31.1281C25.9206 32 23.6804 32 19.2 32H12.8C8.31958 32 6.07937 32 4.36808 31.1281C2.86278 30.3611 1.63893 29.1372 0.871948 27.6319C0 25.9206 0 23.6804 0 19.2V12.8Z" fill="url(#rainbow_base_grad)" />
+
+      <path d="M12.8595 9.15122C18.1264 6.93359 32.2849 6.40501 38 11.0386V32.473L18.6237 41.5L11.8442 11.4394C11.6337 10.5058 11.9774 9.52261 12.8595 9.15122Z" fill="url(#rainbow_blue_card_grad)" fill-opacity="0.8" />
+      <path d="M12.9082 9.2666C15.5182 8.16772 20.3544 7.48085 25.2578 7.65039C30.1383 7.81919 35.0436 8.83573 37.875 11.0996V32.3926L18.7109 41.3213L11.9658 11.4121C11.7645 10.5195 12.0975 9.60796 12.9082 9.2666Z" stroke="white" stroke-opacity="0.46" stroke-width="0.25" />
+
+      <g clip-path="url(#rainbow_front_card_clip)">
+        <g filter="url(#rainbow_frosted_blur)">
+          <rect x="0" y="0" width="32" height="32" fill="url(#rainbow_base_grad)" />
+          <path d="M12.8595 9.15122C18.1264 6.93359 32.2849 6.40501 38 11.0386V32.473L18.6237 41.5L11.8442 11.4394C11.6337 10.5058 11.9774 9.52261 12.8595 9.15122Z" fill="url(#rainbow_blue_card_grad)" fill-opacity="0.8" />
+        </g>
+      </g>
+
+      <path d="M4.92711 20.566C10.1659 17.3646 23.328 11.7853 34.5 12.0064L33.8922 36.8565L9.88235 43L3.99109 23.177C3.69543 22.1822 4.04155 21.1072 4.92711 20.566Z" fill="url(#rainbow_pink_card_grad)" fill-opacity="0.7" />
+      <path d="M34.3711 12.1299L33.7695 36.7578L9.9668 42.8486L4.11133 23.1416C3.82988 22.1946 4.1607 21.1811 4.99219 20.6729C7.60211 19.0779 12.1939 16.886 17.5283 15.1211C22.8226 13.3695 28.8395 12.0422 34.3711 12.1299Z" stroke="white" stroke-opacity="0.4" stroke-width="0.25" />
+
+      <rect opacity="0.6" x="6.37402" y="5.33334" width="1.47141" height="1.47141" transform="rotate(45 6.37402 5.33334)" fill="white" />
+      <rect x="6.47949" y="10.6667" width="0.678565" height="0.678565" transform="rotate(45 6.47949 10.6667)" fill="white" />
+      <rect x="7.75684" y="12.8333" width="0.521439" height="0.521439" transform="rotate(45 7.75684 12.8333)" fill="white" />
+      <rect opacity="0.7" x="2.625" y="8.66666" width="0.883999" height="0.883999" transform="rotate(45 2.625 8.66666)" fill="white" />
+
+      <g filter="url(#rainbow_top_glow)">
+        <ellipse cx="3.48547" cy="5.75449" rx="3.0084" ry="6.83727" transform="rotate(42.1529 3.48547 5.75449)" fill="white" />
+      </g>
+    </g>
+
+    <path d="M12.7998 0.166992H19.2002C21.4429 0.166992 23.1149 0.167113 24.4404 0.275391C25.7641 0.383542 26.7284 0.598501 27.5566 1.02051C29.0303 1.77147 30.2285 2.96968 30.9795 4.44336C31.4015 5.2716 31.6165 6.23586 31.7246 7.55957C31.8329 8.88513 31.833 10.5571 31.833 12.7998V19.2002C31.833 21.4429 31.8329 23.1149 31.7246 24.4404C31.6165 25.7641 31.4015 26.7284 30.9795 27.5566C30.2285 29.0303 29.0303 30.2285 27.5566 30.9795C26.7284 31.4015 25.7641 31.6165 24.4404 31.7246C23.1149 31.8329 21.4429 31.833 19.2002 31.833H12.7998C10.5571 31.833 8.88513 31.8329 7.55957 31.7246C6.23586 31.6165 5.2716 31.4015 4.44336 30.9795C2.96968 30.2285 1.77147 29.0303 1.02051 27.5566C0.598501 26.7284 0.383542 25.7641 0.275391 24.4404C0.167113 23.1149 0.166992 21.4429 0.166992 19.2002V12.7998C0.166992 10.5571 0.167113 8.88513 0.275391 7.55957C0.383542 6.23586 0.598501 5.2716 1.02051 4.44336C1.77147 2.96968 2.96968 1.77147 4.44336 1.02051C5.2716 0.598501 6.23586 0.383542 7.55957 0.275391C8.88513 0.167113 10.5571 0.166992 12.7998 0.166992Z" stroke="white" stroke-opacity="0.4" stroke-width="0.333333" />
+  </g>
+</svg>

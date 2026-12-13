@@ -1,0 +1,278 @@
+:root {
+  color-scheme: dark;
+
+  /* Semantic palette */
+  --color-black: #000000;
+  --color-background: rgba(8, 8, 11, 1);
+  --color-background-transparent: rgba(8, 8, 11, 0);
+  --color-surface: rgba(24, 22, 32, 1);
+  --color-surface-glass: rgba(166, 148, 220, 0.1);
+  --color-surface-glass-strong: rgba(166, 148, 220, 0.3);
+  --color-surface-glass-hover: rgba(166, 148, 220, 1);
+  --color-navbar: rgba(38, 37, 41, 0.3);
+  --color-navbar-mobile: rgba(12, 12, 13, 1);
+
+  --color-text: rgba(255, 255, 255, 1);
+  --color-text-soft: rgba(255, 255, 255, 0.8);
+  --color-text-muted: rgba(255, 255, 255, 0.6);
+  --color-paragraph: rgba(235, 233, 248, 0.8);
+  --color-heading-accent: rgba(209, 202, 255, 1);
+
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-border-card: rgba(255, 255, 255, 0.2);
+  --color-border-icon: rgba(255, 255, 255, 0.4);
+  --color-grid-top: rgba(255, 255, 255, 0.1);
+  --color-grid-bottom: rgba(255, 255, 255, 0);
+  --color-hamburger-bar: #d9d9d9;
+
+  --color-accent-blue: rgba(151, 212, 255, 1);
+  --color-accent-peach: rgba(255, 188, 146, 1);
+  --color-accent-pink: rgba(244, 127, 255, 1);
+  --color-accent-orange: rgba(255, 102, 0, 1);
+  --color-badge-blue: color-mix(in srgb, var(--color-accent-blue) 20%, transparent);
+  --color-badge-peach: color-mix(in srgb, var(--color-accent-peach) 20%, transparent);
+  --color-badge-pink: color-mix(in srgb, var(--color-accent-pink) 20%, transparent);
+
+  /* Decorative & icon accents */
+  --color-star: #ffc35d;
+  --color-check: #0ce952;
+  --color-check-dark: #1b9441;
+  --color-nodes-dark: #931cad;
+  --color-nodes-pink: #ff99fd;
+  --color-nodes-mint: #42ffb0;
+  --color-alarm-dark: #994628;
+  --color-alarm-accent: #ff7949;
+  --color-phone-screen-top: #2d2866;
+  --color-phone-screen-bottom: #28053d;
+  --color-focus: #97d4ff;
+  --color-pricing-check: #2cf493;
+  --color-pricing-cross: #fe8168;
+
+  /* Shadows */
+  --shadow-phone-frame:
+    0px 0px 2px 0px var(--color-text),
+    0px 1px 1px 0px rgba(255, 255, 255, 0.25) inset,
+    0px 4px 4px 0px rgba(255, 127, 251, 0.11) inset,
+    0px 1px 3px 0px rgba(255, 255, 255, 0.72) inset;
+  --shadow-footer-logo: 0px 0px 59.5px 0px rgba(255, 255, 255, 0.25);
+
+  /* Typography */
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Rubik", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-button: "Poppins", "Inter", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: auto;
+  background-color: var(--color-background);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  text-rendering: optimizeSpeed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* Text styles matching reference */
+.text-display {
+  font-family: var(--font-heading);
+  font-size: 128px;
+  font-weight: 600;
+  letter-spacing: -5px;
+  line-height: 1em;
+}
+
+.text-h1 {
+  font-family: var(--font-heading);
+  font-size: 72px;
+  font-weight: 500;
+  letter-spacing: -2px;
+  line-height: 1em;
+}
+
+.text-h2 {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 500;
+  letter-spacing: -2px;
+  line-height: 1em;
+}
+
+.text-h3 {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.2em;
+  letter-spacing: -1px;
+}
+
+.text-h4,
+.text-card-title {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  line-height: 1.4em;
+}
+
+.text-p1-medium {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4em;
+}
+
+.text-p1-semibold {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4em;
+}
+
+.text-p2-regular {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4em;
+}
+
+.text-p2-medium {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4em;
+}
+
+.text-p2-semibold {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4em;
+}
+
+.text-numbers {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 500;
+  letter-spacing: -2px;
+  line-height: 1.5;
+}
+
+.text-gradient {
+  background-image: linear-gradient(96deg,
+      var(--color-accent-blue) 7.9%,
+      var(--color-accent-peach) 50.19%,
+      var(--color-accent-pink) 92.7%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-hero {
+  background-image: linear-gradient(116deg,
+      var(--color-accent-blue) 8%,
+      var(--color-accent-peach) 50%,
+      var(--color-accent-pink) 92%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media only screen and (max-width: 991px) {
+  .text-display {
+    font-size: 72px;
+  }
+
+  .text-h1 {
+    font-size: 56px;
+  }
+
+  .text-h2,
+  .text-numbers {
+    font-size: 36px;
+  }
+
+  .text-h3 {
+    font-size: 28px;
+    line-height: 1em;
+  }
+
+  .text-h4,
+  .text-card-title {
+    font-size: 20px;
+  }
+
+  .text-p1-medium,
+  .text-p1-semibold {
+    font-size: 16px;
+  }
+
+  .text-p2-regular,
+  .text-p2-medium,
+  .text-p2-semibold {
+    font-size: 14px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .text-display {
+    font-size: 60px;
+    letter-spacing: -3px;
+  }
+
+  .text-h1 {
+    font-size: 44px;
+  }
+
+  .text-h2,
+  .text-numbers {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .text-h3 {
+    font-size: 26px;
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .text-display {
+    font-size: 48px;
+  }
+
+  .text-h1 {
+    font-size: 38px;
+  }
+
+  .text-h2,
+  .text-numbers {
+    font-size: 28px;
+  }
+
+  .text-h3 {
+    font-size: 24px;
+  }
+}
+
+/* Keep structural transforms and scroll-linked choreography aligned with the reference site */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
