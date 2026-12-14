@@ -18,14 +18,14 @@ export default function HeroSection({ children }) {
               data-anim="hero-logo"
               className="block h-[48px] w-[48px] shrink-0 overflow-hidden rounded-[25%] border-[0.333px] border-[var(--color-border-icon)]"
               src="/assets/brand/brand-mark.svg"
-              alt="Glowingly"
+              alt="Lumora"
             />
             <span
               data-editable="home-hero-brand-name"
               data-anim="hero-brand"
               className="text-h2 m-0 leading-[1.2em]! font-medium text-[var(--color-text)]"
             >
-              Glowingly
+              Lumora
             </span>
           </div>
 
@@ -87,7 +87,7 @@ export default function HeroSection({ children }) {
               className="text-p1-medium m-0 text-[var(--color-paragraph)]"
               data-editable="home-hero-benefit-description"
             >
-              Glowingly helps you stay on track with your daily self-care routine making it easier.
+              Lumora helps you stay on track with your daily self-care routine making it easier.
             </p>
           </div>
 

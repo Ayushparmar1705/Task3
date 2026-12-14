@@ -30,19 +30,19 @@ const OVERLAY_SCREENS = [
     anim: 'how-screen-1',
     editable: 'home-how-screen-two',
     src: '/assets/home/screen-greeting-v5.webp',
-    alt: 'Glowingly daily greeting screen',
+    alt: 'Lumora daily greeting screen',
   },
   {
     anim: 'how-screen-2',
     editable: 'home-how-screen-three',
     src: '/assets/home/screen-tasks.webp',
-    alt: 'Glowingly to-do list screen',
+    alt: 'Lumora to-do list screen',
   },
   {
     anim: 'how-screen-3',
     editable: 'home-how-screen-four',
     src: '/assets/home/screen-progress-v2.webp',
-    alt: 'Glowingly progress chart screen',
+    alt: 'Lumora progress chart screen',
   },
 ]
 
@@ -132,7 +132,7 @@ export default function HowItWorksSection() {
                     data-editable="home-how-screen-one"
                     className="relative z-[1] h-full w-full max-w-full object-fill"
                     src="/assets/home/screen-welcome-v3.webp"
-                    alt="Glowingly welcome screen"
+                    alt="Lumora welcome screen"
                   />
                   {OVERLAY_SCREENS.map((screen) => (
                     <img

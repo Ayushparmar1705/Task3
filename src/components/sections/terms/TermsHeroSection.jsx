@@ -35,7 +35,7 @@ export default function TermsHeroSection() {
             className="text-p2-medium m-0 w-auto max-w-[580px] text-center text-[var(--color-text-soft)] max-[991px]:w-full max-[991px]:text-[14px]! max-[575px]:text-[13px]!"
             data-editable="terms-page-hero-subtitle"
           >
-            These terms outline your rights and responsibilities when using Glowingly. Please take a
+            These terms outline your rights and responsibilities when using Lumora. Please take a
             moment to read them before getting started.
           </p>
         </div>

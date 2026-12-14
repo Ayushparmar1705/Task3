@@ -399,15 +399,38 @@ export function initHomeAnimations() {
   cleanups.push(initPushBackStack())
 
   const ctx = gsap.context(() => {
-    /* 1. Hero Entrance Animation (applied only to the phone; Hero text stays static) */
-    const heroPhoneAssembly = document.querySelector('[data-anim="how-phone-assembly"]')
-    if (heroPhoneAssembly) {
-      gsap.fromTo(
-        heroPhoneAssembly,
-        { y: 25, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.4, delay: 0.5, ease: 'power2.out' }
-      )
-    }
+    /* 1. Reference home entrance. The headline is visible throughout. */
+    const entranceMedia = gsap.matchMedia()
+    entranceMedia.add('(prefers-reduced-motion: no-preference)', () => {
+      const entrance = gsap.timeline()
+      const brand = document.querySelector('[data-anim="hero-brand"]')
+      const logo = document.querySelector('[data-anim="hero-logo"]')
+
+      if (brand) {
+        entrance
+          .fromTo(brand, { x: 25 }, { x: 0, duration: 0.4, ease: cssEaseOut }, 0.05)
+          .fromTo(brand, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: cssEase }, 0.05)
+      }
+      if (logo) {
+        entrance
+          .fromTo(logo, { scale: 1.2 }, { scale: 1, duration: 0.5, ease: cssEase }, 0.1)
+          .fromTo(logo, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: cssEase }, 0.1)
+      }
+
+      // Animate the assembly independently of its parent scroll transform.
+      for (const [name, delay] of [
+        ['hero-benefit', 0.3],
+        ['hero-stats', 0.4],
+        ['how-phone-assembly', 0.5],
+      ]) {
+        const element = document.querySelector(`[data-anim="${name}"]`)
+        if (!element) continue
+        entrance
+          .fromTo(element, { y: 25 }, { y: 0, duration: 0.4, ease: cssEaseOut }, delay)
+          .fromTo(element, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: cssEase }, delay)
+      }
+    })
+    cleanups.push(() => entranceMedia.revert())
 
     /* 2. Hero Phone & How It Works Scrubbed Scroll Sequences */
     const hero = document.querySelector('[data-anim="hero-section"]')
@@ -754,14 +777,34 @@ export function initHomeAnimations() {
 }
 
 /**
- * Scroll-driven animations for the /features/ page:
+ * Entrance and scroll-driven animations for the /features/ page:
+ * - Hero copy rises 20px in 400ms; phone drops 100px in 800ms.
+ * - Their opacity transitions finish independently in 300ms and 200ms.
  * - Three showcase phones rising from translateY(300px) -> 0 between viewport bottom and 50%
- *   (Hero copy and hero phone remain static on page load)
  */
 export function initFeaturesAnimations() {
   const cleanups = []
 
   const ctx = gsap.context(() => {
+    const entranceMedia = gsap.matchMedia()
+    entranceMedia.add('(prefers-reduced-motion: no-preference)', () => {
+      const copy = document.querySelector('[data-anim="features-hero-copy"]')
+      const phone = document.querySelector('[data-anim="features-hero-phone"]')
+      const entrance = gsap.timeline()
+
+      // Match the reference's independent CSS transform and opacity eases.
+      if (copy) {
+        entrance
+          .fromTo(copy, { y: 20 }, { y: 0, duration: 0.4, ease: cssEaseOut }, 0)
+          .fromTo(copy, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: cssEase }, 0)
+      }
+      if (phone) {
+        entrance
+          .fromTo(phone, { y: -100 }, { y: 0, duration: 0.8, ease: cssEaseInOut }, 0)
+          .fromTo(phone, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: cssEase }, 0)
+      }
+    })
+
     const showcaseAnchors = Array.from(
       document.querySelectorAll('[data-anim="features-showcase-anchor"]')
     )
@@ -784,7 +827,10 @@ export function initFeaturesAnimations() {
       )
     })
 
-    return () => disposers.forEach((fn) => fn())
+    return () => {
+      entranceMedia.revert()
+      disposers.forEach((fn) => fn())
+    }
   })
 
   let cancelled = false

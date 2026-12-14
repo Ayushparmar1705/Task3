@@ -65,7 +65,7 @@ export default function StatsSection() {
                 className="text-p2-medium m-0 text-[var(--color-paragraph)]"
                 data-editable="home-stat-three-label"
               >
-                Self-care tasks completed with Glowingly
+                Self-care tasks completed with Lumora
               </p>
             </div>
 
@@ -100,7 +100,7 @@ export default function StatsSection() {
                     data-editable="home-stats-phone-image"
                     className="block aspect-[386/800] h-auto w-full max-w-full"
                     src="/assets/features/hero-phone.webp"
-                    alt="Glowingly mobile phone interface"
+                    alt="Lumora mobile phone interface"
                   />
                 </div>
                 <div

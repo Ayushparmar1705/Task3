@@ -23,7 +23,7 @@ export default function TermsContentSection() {
               1. Acceptance of Terms
             </h3>
             <p className={BODY_CLASS} data-editable="terms-page-item-1-body">
-              By downloading or using Glowingly, you agree to be bound by these Terms of Service. If
+              By downloading or using Lumora, you agree to be bound by these Terms of Service. If
               you do not agree, please do not use the app.
             </p>
           </div>
@@ -33,7 +33,7 @@ export default function TermsContentSection() {
               2. Use of the App
             </h3>
             <p className={BODY_CLASS} data-editable="terms-page-item-2-body">
-              Glowingly is intended for personal, non-commercial use only. You must be at least 13
+              Lumora is intended for personal, non-commercial use only. You must be at least 13
               years old (or the legal age in your country) to use the app.
             </p>
           </div>
@@ -43,7 +43,7 @@ export default function TermsContentSection() {
               4. Subscription &amp; Billing
             </h3>
             <p className={BODY_CLASS} data-editable="terms-page-item-4-body">
-              Glowingly offers both free and premium plans. Subscriptions will auto-renew unless
+              Lumora offers both free and premium plans. Subscriptions will auto-renew unless
               canceled before the end of the billing cycle. You can manage or cancel your
               subscription through your device&apos;s app store.
             </p>
@@ -64,7 +64,7 @@ export default function TermsContentSection() {
               6. User Content
             </h3>
             <p className={BODY_CLASS} data-editable="terms-page-item-6-body">
-              You retain ownership of any content you create and share using Glowingly, but grant us
+              You retain ownership of any content you create and share using Lumora, but grant us
               a license to use, reproduce, and adapt it.
             </p>
           </div>
@@ -84,7 +84,7 @@ export default function TermsContentSection() {
               8. Termination
             </h3>
             <p className={BODY_CLASS} data-editable="terms-page-item-8-body">
-              We reserve the right to suspend or terminate your access to Glowingly at any time,
+              We reserve the right to suspend or terminate your access to Lumora at any time,
               without notice, for conduct that we believe violates these Terms.
             </p>
           </div>
@@ -94,7 +94,7 @@ export default function TermsContentSection() {
               9. Limitation of Liability
             </h3>
             <p className={BODY_CLASS} data-editable="terms-page-item-9-body">
-              In no event shall Glowingly be liable for any indirect, incidental, or consequential
+              In no event shall Lumora be liable for any indirect, incidental, or consequential
               damages arising out of your use of the app.
             </p>
           </div>
@@ -105,7 +105,7 @@ export default function TermsContentSection() {
             </h3>
             <p className={BODY_CLASS} data-editable="terms-page-item-10-body">
               These Terms shall be governed by and construed in accordance with the laws of the
-              jurisdiction in which Glowingly operates.
+              jurisdiction in which Lumora operates.
             </p>
           </div>
 
@@ -125,7 +125,7 @@ export default function TermsContentSection() {
             </h3>
             <p className={BODY_CLASS} data-editable="terms-page-item-12-body">
               If you have any questions about these Terms, please contact us at
-              support@glowinglyapp.com.
+              support@lumoraapp.com.
             </p>
           </div>
         </div>

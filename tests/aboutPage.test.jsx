@@ -10,7 +10,7 @@ describe('AboutPage', () => {
     expect(
       screen.getByRole('heading', {
         level: 1,
-        name: /we built glowingly to make self-care feel natural/i,
+        name: /we built lumora to make self-care feel natural/i,
       }),
     ).toBeInTheDocument()
     expect(screen.getByRole('heading', { level: 2, name: /what drives us/i })).toBeInTheDocument()

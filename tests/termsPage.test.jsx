@@ -18,7 +18,7 @@ describe('TermsPage', () => {
     expect(
       screen.getByRole('heading', { level: 3, name: /12\. contact us/i }),
     ).toBeInTheDocument()
-    expect(screen.getByText(/support@glowinglyapp\.com/i)).toBeInTheDocument()
+    expect(screen.getByText(/support@lumoraapp\.com/i)).toBeInTheDocument()
 
     for (const sectionId of ['terms-hero', 'terms-content']) {
       expect(container.querySelector(`[data-section-id="${sectionId}"]`)).toBeInTheDocument()

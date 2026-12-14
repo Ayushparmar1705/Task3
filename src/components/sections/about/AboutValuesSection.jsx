@@ -66,7 +66,7 @@ export default function AboutValuesSection() {
                     className="text-p2-regular m-0 text-[var(--color-paragraph)] max-[575px]:text-[14px]!"
                     data-editable="about-page-value-compassion-desc"
                   >
-                    We care deeply about the people using Glowingly. Every feature is made with
+                    We care deeply about the people using Lumora. Every feature is made with
                     empathy and real-life in mind.
                   </p>
                 </div>
@@ -100,7 +100,7 @@ export default function AboutValuesSection() {
                     className="text-p2-regular m-0 text-[var(--color-paragraph)] max-[575px]:text-[14px]!"
                     data-editable="about-page-value-privacy-desc"
                   >
-                    We respect your space. Glowingly is ad-free, and your data is never sold —
+                    We respect your space. Lumora is ad-free, and your data is never sold —
                     because trust matters.
                   </p>
                 </div>

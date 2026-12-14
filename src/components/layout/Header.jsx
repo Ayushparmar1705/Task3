@@ -73,7 +73,7 @@ export default function Header({ currentRoute = 'home', onNavigate }) {
               data-editable="shared-header-brand-name"
               className="font-[family-name:var(--font-body)] text-[18px] leading-none font-medium tracking-[-0.02em] text-[var(--color-text)]"
             >
-              Glowingly
+              Lumora
             </span>
           </a>
 

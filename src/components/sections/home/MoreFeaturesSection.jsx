@@ -58,7 +58,7 @@ const BOTTOM_CARDS = [
     title: 'Available Offline',
     tight: true,
     copyEditable: 'home-more-five-copy',
-    copy: 'Use Glowingly even when you’re not connected.',
+    copy: 'Use Lumora even when you’re not connected.',
     imageEditable: 'home-more-five-image',
     src: '/assets/home/more-offline.webp',
     alt: 'Available Offline preview',

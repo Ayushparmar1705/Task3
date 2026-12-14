@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useLayoutEffect } from 'react'
 import HeroSection from '../components/sections/home/HeroSection.jsx'
 import HowItWorksSection from '../components/sections/home/HowItWorksSection.jsx'
 import FeaturesSection from '../components/sections/home/FeaturesSection.jsx'
@@ -8,7 +8,7 @@ import MoreFeaturesSection from '../components/sections/home/MoreFeaturesSection
 import { initHomeAnimations } from '../utils/animations.js'
 
 export default function HomePage() {
-  useEffect(() => initHomeAnimations(), [])
+  useLayoutEffect(() => initHomeAnimations(), [])
 
   return (
     <div className="overflow-clip" data-page-id="home">

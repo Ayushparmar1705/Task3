@@ -22,7 +22,7 @@ export default function AboutHeroSection() {
             className="text-h1 text-gradient m-0 text-left leading-[1em]! max-[991px]:max-w-[600px] max-[991px]:text-center! max-[991px]:tracking-[-4px]! max-[575px]:max-w-[500px] max-[575px]:tracking-[-3px]!"
             data-editable="about-page-hero-title"
           >
-            We Built Glowingly to Make Self-Care Feel Natural
+            We Built Lumora to Make Self-Care Feel Natural
           </h1>
 
           <div
@@ -43,7 +43,7 @@ export default function AboutHeroSection() {
               data-editable="about-page-hero-desc"
             >
               It started with a simple goal — to help people slow down, check in with themselves,
-              and feel a little better each day. Now, Glowingly supports thousands in building small
+              and feel a little better each day. Now, Lumora supports thousands in building small
               habits with big impact.
             </p>
           </div>
@@ -54,7 +54,7 @@ export default function AboutHeroSection() {
               data-anim="about-hero-photo"
               className="block h-full max-h-[327px] w-full max-w-full scale-[1.2] object-cover"
               src="/assets/about/team-hero.webp"
-              alt="The Glowingly team collaborating"
+              alt="The Lumora team collaborating"
               width={1144}
               height={654}
             />

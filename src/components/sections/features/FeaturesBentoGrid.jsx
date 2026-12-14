@@ -36,7 +36,7 @@ const BENTO_CARDS = [
     titleEditable: 'features-page-bento-offline-title',
     title: 'Available Offline',
     descEditable: 'features-page-bento-offline-desc',
-    desc: 'Use Glowingly even when you’re not connected.',
+    desc: 'Use Lumora even when you’re not connected.',
     imgEditable: 'features-page-bento-offline-img',
     src: '/assets/home/more-offline.webp',
     alt: 'Offline availability preview',

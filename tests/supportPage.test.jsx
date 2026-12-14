@@ -53,7 +53,7 @@ describe('SupportPage', () => {
     expect(screen.getByRole('alert')).toHaveTextContent(/please enter your email/i)
 
     fireEvent.change(screen.getByPlaceholderText('Email'), {
-      target: { value: 'alex@glowingly.com' },
+      target: { value: 'alex@lumora.com' },
     })
     fireEvent.click(screen.getByRole('button', { name: /send message/i }))
     expect(screen.getByRole('status')).toHaveTextContent(

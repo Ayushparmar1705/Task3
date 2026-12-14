@@ -26,12 +26,12 @@ export default function AboutFaqSection() {
         <FaqItem
           question={
             <p className={QUESTION_CLASS} data-editable="about-page-faq-q1">
-              What is Glowingly and who is it for?
+              What is Lumora and who is it for?
             </p>
           }
           answer={
             <p className={ANSWER_CLASS} data-editable="about-page-faq-a1">
-              Glowingly is a gentle self-care app designed for anyone looking to build small, mindful
+              Lumora is a gentle self-care app designed for anyone looking to build small, mindful
               habits. It’s ideal for people who want to improve their well-being without pressure.
             </p>
           }
@@ -45,7 +45,7 @@ export default function AboutFaqSection() {
           }
           answer={
             <p className={ANSWER_CLASS} data-editable="about-page-faq-a2">
-              Glowingly is a gentle self-care app designed for anyone looking to build small, mindful
+              Lumora is a gentle self-care app designed for anyone looking to build small, mindful
               habits. It’s ideal for people who want to improve their well-being without pressure.
             </p>
           }
@@ -55,12 +55,12 @@ export default function AboutFaqSection() {
           defaultOpen
           question={
             <p className={QUESTION_CLASS} data-editable="about-page-faq-q3">
-              Is my data safe with Glowingly?
+              Is my data safe with Lumora?
             </p>
           }
           answer={
             <p className={ANSWER_CLASS} data-editable="about-page-faq-a3">
-              Glowingly is a gentle self-care app designed for anyone looking to build small, mindful
+              Lumora is a gentle self-care app designed for anyone looking to build small, mindful
               habits. It’s ideal for people who want to improve their well-being without pressure.
             </p>
           }
@@ -70,12 +70,12 @@ export default function AboutFaqSection() {
           defaultOpen
           question={
             <p className={QUESTION_CLASS} data-editable="about-page-faq-q4">
-              Is Glowingly free to use?
+              Is Lumora free to use?
             </p>
           }
           answer={
             <p className={ANSWER_CLASS} data-editable="about-page-faq-a4">
-              Glowingly is a gentle self-care app designed for anyone looking to build small, mindful
+              Lumora is a gentle self-care app designed for anyone looking to build small, mindful
               habits. It’s ideal for people who want to improve their well-being without pressure.
             </p>
           }
@@ -85,12 +85,12 @@ export default function AboutFaqSection() {
           defaultOpen
           question={
             <p className={QUESTION_CLASS} data-editable="about-page-faq-q5">
-              Can I use Glowingly offline?
+              Can I use Lumora offline?
             </p>
           }
           answer={
             <p className={ANSWER_CLASS} data-editable="about-page-faq-a5">
-              Glowingly is a gentle self-care app designed for anyone looking to build small, mindful
+              Lumora is a gentle self-care app designed for anyone looking to build small, mindful
               habits. It’s ideal for people who want to improve their well-being without pressure.
             </p>
           }
@@ -100,12 +100,12 @@ export default function AboutFaqSection() {
           defaultOpen
           question={
             <p className={QUESTION_CLASS} data-editable="about-page-faq-q6">
-              What is Glowingly and who is it for?
+              What is Lumora and who is it for?
             </p>
           }
           answer={
             <p className={ANSWER_CLASS} data-editable="about-page-faq-a6">
-              Glowingly is a gentle self-care app designed for anyone looking to build small, mindful
+              Lumora is a gentle self-care app designed for anyone looking to build small, mindful
               habits. It’s ideal for people who want to improve their well-being without pressure.
             </p>
           }

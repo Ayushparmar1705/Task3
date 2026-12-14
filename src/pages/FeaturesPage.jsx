@@ -1,11 +1,12 @@
-import { useEffect } from 'react'
+import { useLayoutEffect } from 'react'
 import FeaturesHeroSection from '../components/sections/features/FeaturesHeroSection.jsx'
 import FeaturesShowcaseSection from '../components/sections/features/FeaturesShowcaseSection.jsx'
 import ReasonsGridSection from '../components/sections/features/ReasonsGridSection.jsx'
 import { initFeaturesAnimations } from '../utils/animations.js'
 
 export default function FeaturesPage() {
-  useEffect(() => initFeaturesAnimations(), [])
+  // Apply entrance start positions before the first paint, including route visits.
+  useLayoutEffect(() => initFeaturesAnimations(), [])
 
   return (
     <div

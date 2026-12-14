@@ -9,7 +9,10 @@ export default function FeaturesHeroSection() {
     >
       <Container>
         <div className="flex items-end justify-between gap-x-[40px] max-[575px]:flex-col max-[575px]:gap-y-[40px]">
-          <div className="flex w-1/2 max-w-[516px] flex-col items-start max-[575px]:w-full max-[575px]:max-w-none">
+          <div
+            className="flex w-1/2 max-w-[516px] flex-col items-start max-[575px]:w-full max-[575px]:max-w-none"
+            data-anim="features-hero-copy"
+          >
             <div className="relative z-[1] mb-[64px] flex max-w-[640px] flex-col items-start justify-center gap-y-[32px] text-left max-[991px]:mb-[48px] max-[575px]:mb-[24px] max-[575px]:max-w-[400px] max-[575px]:gap-y-[24px]">
               <div className="m-0 flex items-center justify-center gap-[10px] rounded-[100px] border border-[var(--color-border-card)] bg-transparent fill-[var(--color-text)] px-[16px] py-[6px] text-[var(--color-text)]">
                 <p
@@ -42,19 +45,22 @@ export default function FeaturesHeroSection() {
               className="text-p1-medium m-0 max-w-[371px] fill-[var(--color-paragraph)] text-[var(--color-paragraph)]"
               data-editable="features-page-hero-subtitle"
             >
-              Explore how Glowingly helps you build calm, consistent habits — one mindful step at a
+              Explore how Lumora helps you build calm, consistent habits — one mindful step at a
               time.
             </p>
           </div>
 
           <div className="relative flex h-[330px] w-full min-w-[297px] max-w-[418px] flex-col items-start justify-start overflow-visible max-[991px]:min-w-[260px] max-[991px]:max-w-[260px] max-[575px]:hidden">
-            <div className="absolute flex h-auto w-full max-w-[402px] items-start justify-center overflow-visible rounded-[72px] bg-[var(--color-black)] p-[8px] [box-shadow:var(--shadow-phone-frame)] max-[991px]:max-w-none max-[991px]:rounded-[44px] max-[991px]:p-[5px]">
+            <div
+              className="absolute flex h-auto w-full max-w-[402px] items-start justify-center overflow-visible rounded-[72px] bg-[var(--color-black)] p-[8px] [box-shadow:var(--shadow-phone-frame)] max-[991px]:max-w-none max-[991px]:rounded-[44px] max-[991px]:p-[5px]"
+              data-anim="features-hero-phone"
+            >
               <div className="h-full w-full overflow-hidden rounded-[64px] bg-[linear-gradient(180deg,var(--color-phone-screen-top)_0%,var(--color-phone-screen-bottom)_100%)] max-[991px]:rounded-[39px]">
                 <img
                   data-editable="features-page-hero-phone-img"
                   className="block h-auto w-full max-w-full"
                   src="/assets/features/hero-phone.webp"
-                  alt="Glowingly mobile app screen"
+                  alt="Lumora mobile app screen"
                   width={804}
                   height={1748}
                 />

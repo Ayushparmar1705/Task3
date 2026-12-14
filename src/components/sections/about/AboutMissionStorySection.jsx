@@ -20,7 +20,7 @@ export default function AboutMissionStorySection() {
               className="text-p2-medium m-0 text-[var(--color-paragraph)]"
               data-editable="about-page-mission-desc"
             >
-              We believe that taking care of yourself shouldn’t feel like a chore. Glowingly was
+              We believe that taking care of yourself shouldn’t feel like a chore. Lumora was
               created to offer a space where daily wellness feels light, not loaded. We focus on
               simple guidance, flexible tools, and a calming experience — so you can show up for
               yourself without pressure.
@@ -38,7 +38,7 @@ export default function AboutMissionStorySection() {
               className="text-p2-medium m-0 text-[var(--color-paragraph)]"
               data-editable="about-page-story-desc"
             >
-              Glowingly was born out of frustration with apps that demanded too much or felt too
+              Lumora was born out of frustration with apps that demanded too much or felt too
               clinical. We wanted something softer — a space that gently supports the ups and downs
               of real life. What started as a passion project is now a growing community of users
               who value mindfulness, simplicity, and self-kindness.

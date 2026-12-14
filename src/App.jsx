@@ -6,6 +6,7 @@ import AboutPage from './pages/AboutPage.jsx'
 import PricingPage from './pages/PricingPage.jsx'
 import SupportPage from './pages/SupportPage.jsx'
 import TermsPage from './pages/TermsPage.jsx'
+import FeedbackPage from './pages/FeedbackPage.jsx'
 
 function resolveRoute(pathname) {
   const normalized = pathname.replace(/\/+$/, '') || '/'
@@ -14,16 +15,18 @@ function resolveRoute(pathname) {
   if (normalized === '/pricing') return 'pricing'
   if (normalized === '/support') return 'support'
   if (normalized === '/terms-service') return 'terms'
+  if (normalized === '/testimonials') return 'feedback'
   return 'home'
 }
 
 const PAGE_TITLES = {
-  home: 'Glowingly',
-  features: 'Features – Glowingly',
-  about: 'About – Glowingly',
-  pricing: 'Pricing – Glowingly',
-  support: 'Support – Glowingly',
-  terms: 'Terms & Service – Glowingly',
+  home: 'Lumora',
+  feedback: 'Feedback – Lumora',
+  features: 'Features – Lumora',
+  about: 'About – Lumora',
+  pricing: 'Pricing – Lumora',
+  support: 'Support – Lumora',
+  terms: 'Terms & Service – Lumora',
 }
 
 export default function App() {
@@ -38,7 +41,7 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    document.title = PAGE_TITLES[route] || 'Glowingly'
+    document.title = PAGE_TITLES[route] || 'Lumora'
   }, [route])
 
   function handleNavigate(event, targetPath) {
@@ -72,6 +75,8 @@ export default function App() {
         <SupportPage onNavigate={handleNavigate} />
       ) : route === 'terms' ? (
         <TermsPage />
+      ) : route === 'feedback' ? (
+        <FeedbackPage />
       ) : (
         <HomePage />
       )}

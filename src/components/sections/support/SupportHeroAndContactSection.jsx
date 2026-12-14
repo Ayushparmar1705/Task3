@@ -235,7 +235,7 @@ export default function SupportHeroAndContactSection({ onNavigate }) {
               <div className="grid w-full grid-cols-2 grid-rows-[minmax(auto,1fr)] gap-[8px]">
                 <a
                   href="#social-x"
-                  aria-label="Follow Glowingly on X"
+                  aria-label="Follow Lumora on X"
                   onClick={(event) => event.preventDefault()}
                   className={SOCIAL_TILE_CLASS}
                   data-editable="support-page-social-x"
@@ -247,7 +247,7 @@ export default function SupportHeroAndContactSection({ onNavigate }) {
 
                 <a
                   href="#social-linkedin"
-                  aria-label="Connect with Glowingly on LinkedIn"
+                  aria-label="Connect with Lumora on LinkedIn"
                   onClick={(event) => event.preventDefault()}
                   className={SOCIAL_TILE_CLASS}
                   data-editable="support-page-social-linkedin"
@@ -259,7 +259,7 @@ export default function SupportHeroAndContactSection({ onNavigate }) {
 
                 <a
                   href="#social-facebook"
-                  aria-label="Follow Glowingly on Facebook"
+                  aria-label="Follow Lumora on Facebook"
                   onClick={(event) => event.preventDefault()}
                   className={SOCIAL_TILE_CLASS}
                   data-editable="support-page-social-facebook"
@@ -271,7 +271,7 @@ export default function SupportHeroAndContactSection({ onNavigate }) {
 
                 <a
                   href="#social-discord"
-                  aria-label="Join Glowingly on Discord"
+                  aria-label="Join Lumora on Discord"
                   onClick={(event) => event.preventDefault()}
                   className={SOCIAL_TILE_CLASS}
                   data-editable="support-page-social-discord"
@@ -328,7 +328,7 @@ export default function SupportHeroAndContactSection({ onNavigate }) {
                     className="text-p2-regular m-0 text-[var(--color-paragraph)] max-[575px]:text-[13px]!"
                     data-editable="support-page-email-value"
                   >
-                    support@glowingly.com
+                    support@lumora.com
                   </p>
                 </div>
               </div>

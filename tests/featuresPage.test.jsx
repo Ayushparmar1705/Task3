@@ -18,7 +18,7 @@ describe('FeaturesPage', () => {
     expect(screen.getByText('Smart Task & Reminder')).toBeInTheDocument()
     expect(screen.getByText('Streak Calendar')).toBeInTheDocument()
     expect(screen.getByText('Available Offline')).toBeInTheDocument()
-    expect(screen.getByText(/more reasons to love glowingly/i)).toBeInTheDocument()
+    expect(screen.getByText(/more reasons to love lumora/i)).toBeInTheDocument()
 
     for (const sectionId of [
       'features-hero',

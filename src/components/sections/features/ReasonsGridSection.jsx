@@ -72,7 +72,7 @@ export default function ReasonsGridSection() {
             className="text-h2 text-gradient m-0 text-center leading-[1em]! max-[991px]:max-w-[600px] max-[991px]:tracking-[-4px]! max-[575px]:max-w-[500px] max-[575px]:tracking-[-3px]!"
             data-editable="features-page-reasons-title"
           >
-            More Reasons to Love Glowingly
+            More Reasons to Love Lumora
           </h2>
         </div>
 

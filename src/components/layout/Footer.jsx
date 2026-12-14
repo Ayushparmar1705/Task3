@@ -10,7 +10,7 @@ const FOOTER_LINKS = [
   { href: '/features/', label: 'Features', editable: 'shared-footer-link-features', route: true },
   { href: '/pricing/', label: 'Pricing', editable: 'shared-footer-link-pricing', route: true },
   { href: '/support/', label: 'Support', editable: 'shared-footer-link-support', route: true },
-  { href: '/testimonials/', label: 'Feedbacks', editable: 'shared-footer-link-feedbacks', route: false },
+  { href: '/testimonials/', label: 'Feedbacks', editable: 'shared-footer-link-feedbacks', route: true },
   { href: '#', label: 'Community', editable: 'shared-footer-link-community', route: false },
 ]
 
@@ -54,7 +54,7 @@ export default function Footer({ onNavigate }) {
           data-anim="footer-logo"
           className="pointer-events-none block h-[119px] w-[119px] overflow-hidden rounded-[29.75px] border-[0.333px] border-[var(--color-border-icon)] [box-shadow:var(--shadow-footer-logo)] max-[991px]:h-[64px] max-[991px]:w-[64px] max-[991px]:rounded-[16px] max-[575px]:rounded-[20px]"
           src="/assets/brand/brand-mark.svg"
-          alt="Glowingly"
+          alt="Lumora"
         />
 
         <h2
@@ -86,7 +86,7 @@ export default function Footer({ onNavigate }) {
             className="text-p2-medium m-0 text-[var(--color-text-soft)] max-[575px]:text-[12px]!"
             data-editable="shared-footer-copyright"
           >
-            ©2026 All rights reserved by Glowingly
+            ©2026 All rights reserved by Lumora
           </p>
           <div
             className="h-[4px] w-[4px] min-w-[4px] rounded-[10px] bg-[var(--color-text-soft)] max-[575px]:hidden"

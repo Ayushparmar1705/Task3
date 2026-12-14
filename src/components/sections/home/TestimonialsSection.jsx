@@ -14,7 +14,7 @@ const REVIEWS = [
     key: 'one',
     title: '“Helps me stay grounded!',
     quote:
-      'The meditative features of Glowingly give me a moment of peace amid my busy work life. It’s become an essential part of my day.',
+      'The meditative features of Lumora give me a moment of peace amid my busy work life. It’s become an essential part of my day.',
     avatar: '/assets/home/avatar-3.webp',
     author: 'Annie',
     score: '5.0',
@@ -23,7 +23,7 @@ const REVIEWS = [
     key: 'two',
     title: '“Finally, something that works!',
     quote:
-      'I’ve downloaded countless apps, but Glowingly is the first that actually helps me connect with myself and manage stress effectively.',
+      'I’ve downloaded countless apps, but Lumora is the first that actually helps me connect with myself and manage stress effectively.',
     avatar: '/assets/home/avatar-1.webp',
     author: 'Sam',
     score: '5.0',
@@ -32,7 +32,7 @@ const REVIEWS = [
     key: 'three',
     title: '“Incredible support system!',
     quote:
-      'The community aspect of Glowingly is amazing. Sharing experiences and tips with others makes me feel less alone in my journey.',
+      'The community aspect of Lumora is amazing. Sharing experiences and tips with others makes me feel less alone in my journey.',
     avatar: '/assets/home/avatar-4.webp',
     author: 'Taylor',
     score: '5.0',
@@ -61,7 +61,7 @@ export default function TestimonialsSection() {
             data-editable="home-testimonials-icon"
             className="mb-[18px] h-[56px] w-[56px] overflow-hidden rounded-[14px] object-cover"
             src="/assets/brand/brand-mark-rainbow.svg"
-            alt="Glowingly"
+            alt="Lumora"
           />
           <h2
             className="text-h2 text-gradient m-0 text-center leading-[1em]! max-[991px]:max-w-[600px] max-[991px]:tracking-[-4px]! max-[575px]:max-w-[500px] max-[575px]:tracking-[-3px]!"
