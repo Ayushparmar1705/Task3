@@ -4,6 +4,16 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+
+  devtools: {
+    apply: 'serve',
+    embeddedVisibility: 'normal',
+    dockPreferences: {
+      defaultMode: 'edge',
+      defaultPosition: 'bottom',
+    },
+  },
+
   test: {
     environment: 'jsdom',
     include: ['tests/**/*.test.{js,jsx}'],
